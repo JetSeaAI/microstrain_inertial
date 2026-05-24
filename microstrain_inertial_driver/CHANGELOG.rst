@@ -2,6 +2,33 @@
 Changelog for package microstrain_inertial_driver
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+4.9.0 (2026-05-21)
+------------------
+* Updates submodules(`#402 <https://github.com/LORD-MicroStrain/microstrain_inertial/issues/402>`_)
+  -Adding support for Nova GNSS development kit
+  -Adding experimental GNSS receiver reset service and conservative RTK mode
+* Contributors: Aidan
+
+4.8.1 (2026-04-08)
+------------------
+* Fixed spelling mistake in README
+* Contributors: Aidan
+
+4.8.0 (2025-10-22)
+------------------
+* Updates submodule (`#394 <https://github.com/LORD-MicroStrain/microstrain_inertial/issues/394>`_)
+* Contributors: Rob
+
+4.7.0 (2025-06-05)
+------------------
+* Adds support for CV7-GNSS-INS (`#388 <https://github.com/LORD-MicroStrain/microstrain_inertial/issues/388>`_)
+* Contributors: Rob
+
+4.6.0 (2025-04-15)
+------------------
+* ROS: Adds system time sync status and adds valid_flags to gps_timestamp in MIP header (`#380 <https://github.com/LORD-MicroStrain/microstrain_inertial/issues/380>`_)
+* Contributors: Rob
+
 4.5.0 (2024-11-07)
 ------------------
 * ROS submodule update 11 07 2024 (`#363 <https://github.com/LORD-MicroStrain/microstrain_inertial/issues/363>`_)
